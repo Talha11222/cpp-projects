@@ -1,0 +1,31 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+*.dSYM/
+
+# IDE & Editor files
+.vscode/
+.vs/
+*.suo
+*.user
+*.sln
+*.vcxproj*
+.idea/
+extensions/
+argv.json
+
+# Runtime generated data files
+drivers.txt
+passengers.txt
+buses.txt
+products.txt
+orders.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
